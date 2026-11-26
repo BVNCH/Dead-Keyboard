@@ -24,7 +24,7 @@ Turn any spare USB keyboard into a programmable Stream Deck on Windows. Features
 
 ## Setup & Installation
 
-1. Download and extract **`DeadKeyboard.zip`** from the **Releases** page. https://github.com/BVNCH/Dead-Keyboard/releases/tag/1
+1. Download and extract **`DeadKeyboard.zip`** from the **Releases** page. **[Download DeadKeyboard (Latest Release)](https://github.com/BVNCH/Dead-Keyboard/releases/tag/1)**
 2. Open the included **`Interception`** (`command line installer`) folder, launch **Command Prompt (CMD) as Administrator**, run:
    ```cmd
    install-interception.exe /install
